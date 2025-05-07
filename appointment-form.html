@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Booking</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+<body>
+    <div class="appointment-container">
+        <h2 data-translate="appointment">Book an Appointment</h2>
+        <form id="appointmentForm">
+            <div class="form-group">
+                <label for="name" data-translate="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email" data-translate="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone" data-translate="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="date" data-translate="date">Preferred Date</label>
+                <input type="text" id="date" name="date" class="datepicker" required>
+            </div>
+            <div class="form-group">
+                <label for="service" data-translate="service">Service</label>
+                <select id="service" name="service" required>
+                    <option value="">Select a service</option>
+                    <option value="general">General Surgery</option>
+                    <option value="laparoscopy">Laparoscopic Surgery</option>
+                    <option value="oncology">Oncological Surgery</option>
+                    <option value="liver">Liver & Gallbladder Surgery</option>
+                    <option value="thyroid">Thyroid Surgery</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message" data-translate="message">Message</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+            <button type="submit" data-translate="submit">Submit</button>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "en": {
+    "appointment": "Book an Appointment",
+    "testimonials": "Patient Testimonials",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "date": "Preferred Date",
+    "service": "Service",
+    "message": "Message",
+    "submit": "Submit"
+  },
+  "ar": {
+    "appointment": "حجز موعد",
+    "testimonials": "آراء المرضى",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "phone": "الهاتف",
+    "date": "التاريخ المفضل",
+    "service": "الخدمة",
+    "message": "الرسالة",
+    "submit": "إرسال"
+  }
+}

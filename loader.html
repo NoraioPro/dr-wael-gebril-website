@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جاري التحميل - عيادة الدكتور وائل جبريل</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f8f9fa;
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .loader-container {
+            text-align: center;
+        }
+        
+        .loader-svg {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 20px;
+        }
+        
+        .loader-text {
+            color: #0077b6;
+            font-size: 1.2rem;
+        }
+        
+        .circle {
+            fill: none;
+            stroke: #0077b6;
+            stroke-width: 5;
+            stroke-linecap: round;
+            stroke-dasharray: 283;
+            stroke-dashoffset: 280;
+            animation: dash 1.5s ease-in-out infinite;
+        }
+        
+        @keyframes dash {
+            0% {
+                stroke-dashoffset: 280;
+            }
+            50% {
+                stroke-dashoffset: 0;
+            }
+            100% {
+                stroke-dashoffset: -280;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="loader-container">
+        <svg class="loader-svg" viewBox="0 0 100 100">
+            <circle class="circle" cx="50" cy="50" r="45" />
+        </svg>
+        <div class="loader-text">جاري التحميل...</div>
+    </div>
+</body>
+</html>
