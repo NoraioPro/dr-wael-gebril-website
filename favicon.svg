@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Gebril Clinic">
+  <rect width="100" height="100" rx="22" fill="#0b2545"/>
+  <g fill="none" stroke-width="9" stroke-linecap="round">
+    <path d="M71.4 32A28 28 0 1 0 78 50" stroke="#35c2d3"/>
+    <path d="M78 50H52" stroke="#fff"/>
+  </g>
+</svg>

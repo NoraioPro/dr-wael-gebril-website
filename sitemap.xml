@@ -1,45 +1,129 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.drwaelgebril.com/</loc>
-    <lastmod>2023-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>monthly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/1.0"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/"/>
   </url>
   <url>
-    <loc>https://www.drwaelgebril.com/en.html</loc>
-    <lastmod>2023-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.drwaelgebril.com/en/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>monthly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/1.0"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/"/>
   </url>
   <url>
     <loc>https://www.drwaelgebril.com/services/laparoscopy.html</loc>
-    <lastmod>2023-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>monthly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/services/laparoscopy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/0.8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/services/laparoscopy.html"/>
+  </url>
+  <url>
+    <loc>https://www.drwaelgebril.com/en/services/laparoscopy.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>monthly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/services/laparoscopy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/0.8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/services/laparoscopy.html"/>
   </url>
   <url>
     <loc>https://www.drwaelgebril.com/services/oncology.html</loc>
-    <lastmod>2023-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>monthly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/services/oncology.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/0.8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/services/oncology.html"/>
+  </url>
+  <url>
+    <loc>https://www.drwaelgebril.com/en/services/oncology.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>monthly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/services/oncology.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/0.8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/services/oncology.html"/>
   </url>
   <url>
     <loc>https://www.drwaelgebril.com/services/liver-gallbladder.html</loc>
-    <lastmod>2023-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>monthly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/services/liver-gallbladder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/0.8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/services/liver-gallbladder.html"/>
+  </url>
+  <url>
+    <loc>https://www.drwaelgebril.com/en/services/liver-gallbladder.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>monthly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/services/liver-gallbladder.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/0.8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/services/liver-gallbladder.html"/>
   </url>
   <url>
     <loc>https://www.drwaelgebril.com/services/general-surgery.html</loc>
-    <lastmod>2023-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>monthly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/services/general-surgery.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/0.8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/services/general-surgery.html"/>
+  </url>
+  <url>
+    <loc>https://www.drwaelgebril.com/en/services/general-surgery.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>monthly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/services/general-surgery.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/0.8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/services/general-surgery.html"/>
   </url>
   <url>
     <loc>https://www.drwaelgebril.com/services/thyroid.html</loc>
-    <lastmod>2023-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>monthly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/services/thyroid.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/0.8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/services/thyroid.html"/>
+  </url>
+  <url>
+    <loc>https://www.drwaelgebril.com/en/services/thyroid.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>monthly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/services/thyroid.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/0.8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/services/thyroid.html"/>
+  </url>
+  <url>
+    <loc>https://www.drwaelgebril.com/privacy.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>yearly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/0.3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://www.drwaelgebril.com/en/privacy.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>undefined</changefreq>
+    <priority>yearly</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.drwaelgebril.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drwaelgebril.com/0.3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drwaelgebril.com/privacy.html"/>
   </url>
 </urlset>
