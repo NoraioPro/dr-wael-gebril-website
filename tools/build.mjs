@@ -6,7 +6,8 @@
 //   /en/index.html, /en/services/*.html, /en/privacy.html (English)
 //   /404.html, /en.html (redirect), /sitemap.xml, /robots.txt, /site.webmanifest
 
-import { mkdirSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, posix } from "node:path";
 import { fileURLToPath } from "node:url";
 import { site } from "../content/site.mjs";
@@ -14,6 +15,10 @@ import * as ar from "../content/ar.mjs";
 import * as en from "../content/en.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+// Cache-busting: a short content hash per asset, so a changed stylesheet is never served stale.
+const hash = (rel) => createHash("sha256").update(readFileSync(join(ROOT, rel))).digest("hex").slice(0, 10);
+const CSS_V = hash("css/styles.css");
+const JS_V = hash("js/main.js");
 const L = { ar, en };
 const OTHER = { ar: "en", en: "ar" };
 
@@ -183,7 +188,7 @@ function layout({ lang, from, title, description, ogType = "website", noindex = 
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
-  <link rel="stylesheet" href="${r}css/styles.css?v=${site.buildDate}">
+  <link rel="stylesheet" href="${r}css/styles.css?v=${CSS_V}">
   ${ld.length ? jsonLd({ "@context": "https://schema.org", "@graph": ld }) : ""}
 </head>
 <body>
@@ -218,7 +223,7 @@ ${footer({ lang, from, homeHref, anchor })}
   <a class="btn btn-outline" href="${telLink}">${ico("phone")}${esc(u.cta.callShort)}</a>
   <a class="btn btn-wa" href="${waLink(lang)}" target="_blank" rel="noopener">${ico("whatsapp")}${esc(u.cta.waShort)}</a>
 </div>
-<script src="${r}js/main.js?v=${site.buildDate}" defer></script>
+<script src="${r}js/main.js?v=${JS_V}" defer></script>
 </body>
 </html>
 `;
